@@ -1,0 +1,29 @@
+Dataset rows: 4521
+Training rows: 2712
+Validation rows: 904
+Testing rows: 905
+
+Validation Results
+KNN (setting=3) - Validation F1: 0.149
+KNN (setting=5) - Validation F1: 0.092
+KNN (setting=9) - Validation F1: 0.052
+Decision Tree (setting=3) - Validation F1: 0.034
+Decision Tree (setting=5) - Validation F1: 0.067
+Decision Tree (setting=8) - Validation F1: 0.115
+
+Chosen Classifier: KNN
+Selected Setting: 3
+Best Validation F1: 0.149
+
+Final Test Results
+Confusion matrix:
+[[779  22]
+ [ 91  13]]
+Precision: 0.371
+Recall: 0.125
+F1-score: 0.187
+ROC-AUC: 0.583
+
+Conclusion:
+The selected model missed 91 actual subscribers by predicting them as non-subscribers (false negatives).
+Its recall is 0.125, meaning it identified 12.5% of actual subscribers. A higher recall would mean fewer actual subscribers are missed.
