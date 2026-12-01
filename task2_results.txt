@@ -1,0 +1,27 @@
+Dataset rows: 4521
+Train/test rows: 3616 / 905
+
+Decision Tree - Depth 4
+Confusion matrix (2 x 2):
+[[800   1]
+ [104   0]]
+Precision: 0.0
+Recall: 0.0
+F1-score: 0.0
+ROC-AUC: 0.531
+
+Decision Tree - Depth 8
+Confusion matrix (2 x 2):
+[[788  13]
+ [104   0]]
+Precision: 0.0
+Recall: 0.0
+F1-score: 0.0
+ROC-AUC: 0.561
+
+Comparison Table
+Depth | F1-score | ROC-AUC
+    4 |    0.000 |   0.531
+    8 |    0.000 |   0.561
+
+Both depths have the same test F1-score.
